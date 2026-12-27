@@ -105,3 +105,13 @@ details{interpolate-size:allow-keywords}details::details-content{height:0;overfl
 .senas{position:absolute;inset:0;pointer-events:none}
 .base{transition:opacity .35s}.previo{filter:blur(7px)}
 @media(min-width:900px) and (max-width:1250px) and (orientation:landscape){.t2 b{font-size:clamp(46px,8.6vh,80px)}.t2 span{max-width:11.5em;font-size:19px}}
+/* muro de marcas */
+.firmas{height:330vh;height:330lvh;background:#0b1018}.firmas__fija{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;isolation:isolate;display:flex;flex-direction:column;padding:calc(30px + env(safe-area-inset-top)) 20px calc(26px + env(safe-area-inset-bottom))}
+.fondos{position:absolute;z-index:-1;inset:0}.fondos img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%;opacity:0}.fondos::after{content:'';position:absolute;inset:0;background:#0b1018d1}
+.firmas h2{font-size:22px;font-weight:600;line-height:1.2}
+.pared{flex:1;min-height:0;margin:22px 0;display:flex;flex-direction:column;justify-content:center;text-transform:uppercase}.pared p{display:flex;justify-content:space-between;line-height:.86;font-family:'Sofia Sans Extra Condensed','Arial Narrow',sans-serif;white-space:nowrap}.pared b{font-weight:800}
+.pared--w{display:none}
+.cuales{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;font-weight:600;font-size:17px}.cuales li{position:relative;padding-top:13px}.cuales li::before,.cuales li::after{content:'';position:absolute;left:0;top:0;height:3px;width:100%;background:#ffffff38}.cuales li::after{background:var(--c);transform:scaleX(var(--v,0));transform-origin:0 50%}
+@media(min-width:760px) and (orientation:landscape){.pared--m{display:none}.pared--w{display:flex}}
+@media(min-width:900px){.firmas__fija{padding:44px 48px 40px}.firmas h2{font-size:30px}.cuales{font-size:22px;gap:28px}}
+@media(max-height:480px) and (orientation:landscape){.firmas__fija{padding:14px 20px 12px}.firmas h2{font-size:17px}.pared{margin:8px 0}.cuales{font-size:15px}.cuales li{padding-top:8px}}
